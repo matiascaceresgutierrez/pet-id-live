@@ -1,4 +1,4 @@
-# PET-ID LIVE · KUNDEV — Demo v6
+# PET-ID LIVE · KUNDEV — Demo v8
 
 Prototipo estático de identificación animal con QR, control de salud, alertas de extravío, comunidad, membresías, pedidos de collares y finanzas operacionales.
 
@@ -12,7 +12,12 @@ python -m http.server 8000
 Abrir http://localhost:8000/ en el navegador. Para probar la entrada única:
 - Usuario: 99.999.991-3 | PetUser26!
 - Usuarios cercanos/lejanos: 99.999.992-1 y 99.999.993-K | PetUser26!
-- Administración: 99.999.994-8 | PetAdmin26!
+- Administración 1: 99.999.994-8 | PetAdmin26!
+- Administración 2: 99.999.995-6 | PetAdmin02!
+- Administración 3: 99.999.996-4 | PetAdmin03!
+- Administración 4: 99.999.997-2 | PetAdmin04!
+
+Los cuatro RUT son ficticios y cuentan con acceso administrativo completo a la simulación local. La identidad de cada cuenta se muestra en el panel. La sesión antigua de administrador debe volver a iniciar sesión.
 
 ## Estructura
 - index.html: entrada única.
@@ -49,3 +54,6 @@ Finanzas muestra caja por mes, ingresos automáticos de pedidos pagados y mensua
 
 ## v6 — Finanzas gerenciales
 Tres vistas: resumen mensual, movimientos y cobros/suscripciones. Resumen muestra ingresos, egresos, flujo neto y saldo acumulado desde el primer registro (no saldo bancario), comparación con el mes anterior, 6 meses de tendencia, acumulado anual al corte, origen de ingresos y categoría de gasto, y presupuesto editable por mes. Aportes de capital se distinguen de ingresos operativos. La proyección recurrente es la base vigente actual por la tarifa mensual vigente, no ingresos confirmados; las renovaciones pendientes son estimaciones de una mensualidad y los pedidos pendientes no entran a caja. Seguimiento del estado actual y vencimientos próximos a siete días. Los registros manuales se filtran y buscan; se añadieron categorías operacionales. CSV incluye resumen y detalle del mes; Informe PDF abre impresión del informe mensual para guardar como PDF. Solo simulación local, no conciliación, facturación ni contabilidad formal.
+
+## v8 — Cuatro administradores ficticios
+Cuatro cuentas administrativas independientes, con permisos iguales y acceso desde el mismo formulario de RUT y clave. La versión publicada no incluye ningún identificador personal ni clave privada.
