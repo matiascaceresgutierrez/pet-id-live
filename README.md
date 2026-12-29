@@ -1,4 +1,4 @@
-# PET-ID LIVE · KUNDEV — Demo v8
+# PET-ID LIVE · KUNDEV — Demo v9
 
 Prototipo estático de identificación animal con QR, control de salud, alertas de extravío, comunidad, membresías, pedidos de collares y finanzas operacionales.
 
@@ -57,3 +57,6 @@ Tres vistas: resumen mensual, movimientos y cobros/suscripciones. Resumen muestr
 
 ## v8 — Cuatro administradores ficticios
 Cuatro cuentas administrativas independientes, con permisos iguales y acceso desde el mismo formulario de RUT y clave. La versión publicada no incluye ningún identificador personal ni clave privada.
+
+## v9 — Formato automático del RUT
+El inicio de sesión y el registro formatean el RUT automáticamente al escribir o pegar, incluso con dígito verificador K. Basta escribir los números y el dígito verificador; el sistema agrega los puntos y el guion. Se valida el dígito verificador como antes.
